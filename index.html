@@ -226,6 +226,100 @@ header .btn:hover{background:#a94500}
 @media(max-width:560px){.capability-grid{grid-template-columns:1fr}.capability:last-child{grid-column:auto}.capability{padding:21px}.ai-display{font-size:clamp(2.6rem,11vw,4.3rem)}.section-label{font-size:.58rem;gap:7px}.label-rule{width:12px}.operating-model{gap:9px 12px}.operating-model .rail-arrow{display:none}.operating-model span:not(.rail-arrow){width:calc(50% - 8px)}.operating-model span:last-child{width:100%}.ai-hero-lead{font-size:1.15rem}.ai-hero-copy{font-size:.94rem}.model-controls,.decision-results,.geo-intents,.geo-signals{padding:17px}.phone-bubble{min-height:unset}.ai-section{padding-top:59px}.demo-tabs button span:last-child{line-height:1.2;text-align:center}}
 @media(prefers-reduced-motion:reduce){.geo-meter i,.demo-tabs button{transition:none}}
 
+
+/* 2026 UI/UX REVISION: full-width visual break, unified editorial banners, explicit controls */
+#agents{position:relative;isolation:isolate;padding:85px 0 90px;margin-top:84px}
+#agents::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:#fff;border-top:1px solid #eaddce;border-bottom:1px solid #eaddce}
+.ai-section .ai-display{max-width:1000px}
+.ai-section .ai-hero-copy{max-width:730px}
+.operating-model{background:#f8f3ed;border:1px solid #ece1d5;box-shadow:none;margin-bottom:56px}
+.ai-subhead-row{margin-bottom:23px}
+.capability-carousel{background:#f6eee6;border:1px solid #e6d6c7;border-radius:22px;overflow:hidden;box-shadow:0 17px 38px rgba(53,25,28,.08)}
+.carousel-viewport{position:relative}
+.carousel-banner{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(270px,.77fr);min-height:460px}
+.carousel-banner[hidden]{display:none!important}
+.banner-main{padding:45px clamp(25px,4.3vw,51px) 38px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.banner-overline{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:30px}
+.banner-number{font:800 .75rem 'Instrument Sans',sans-serif;letter-spacing:.12em;color:var(--orange)}
+.banner-category{font-size:.74rem;font-weight:800;letter-spacing:.14em;color:#6d4e44}
+.banner-main h4{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(2.1rem,4.15vw,3.15rem);line-height:1.085;letter-spacing:-.046em;max-width:17ch;margin-bottom:18px}
+.banner-main>p:not(.banner-emphasis){font-size:1.025rem;line-height:1.56;max-width:54ch;color:#654c48}
+.banner-emphasis{font-size:.97rem;line-height:1.5;font-weight:700;max-width:55ch;margin:13px 0 24px;color:var(--ai-dark)}
+.banner-cta{background:var(--orange);color:#fff;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:space-between;gap:19px;padding:13px 18px;border-radius:9px;margin-top:auto;font-size:.85rem;box-shadow:0 4px 0 #983c00;transition:background .15s,transform .15s}
+.banner-cta:hover{background:#ae4700;transform:translateY(-2px)}
+.banner-cta:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.banner-cta span{font-size:1.05rem}
+.banner-footnote{border-top:1px solid #ddcbb9;margin-top:auto;padding-top:17px;font-size:.71rem;font-weight:800;letter-spacing:.10em;color:#86665d}
+.banner-aside{background:#f0e1d2;border-left:1px solid #dfcab8;padding:44px clamp(23px,3.2vw,36px) 32px;display:flex;flex-direction:column;gap:0}
+.aside-label{color:var(--orange);font-size:.67rem;font-weight:800;letter-spacing:.16em;margin-bottom:14px}
+.aside-step{padding:18px 0 16px;border-bottom:1px solid #d9c5b4}
+.aside-step span,.aside-outcome span{display:block;color:#88695d;font-size:.62rem;font-weight:800;letter-spacing:.12em;margin-bottom:6px}
+.aside-step strong{font-size:.92rem;font-weight:700;line-height:1.4;display:block}
+.aside-outcome{padding-top:22px;margin-top:auto}
+.aside-outcome span{color:var(--orange)}
+.aside-outcome p{font:800 1.13rem/1.31 'Bricolage Grotesque',system-ui,sans-serif}
+.carousel-controls{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:15px;background:#fff;padding:18px 24px;border-top:1px solid #e6d6c7}
+.carousel-identity{display:flex;align-items:center;gap:14px}
+.carousel-counter{font:800 1.16rem 'Bricolage Grotesque',system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.carousel-counter small{color:#9a8477;font-size:.8rem}
+.carousel-hint{font-size:.72rem;color:#80685e;line-height:1.25;max-width:155px}
+.carousel-dots{display:flex;align-items:center;justify-content:center;gap:5px}
+.carousel-dot{position:relative;border:0;background:transparent;width:34px;height:36px;padding:0;cursor:pointer;display:grid;place-items:center}
+.carousel-dot::before{content:"";display:block;width:26px;height:5px;background:#dfcbb9;border-radius:20px;transition:background .15s,width .15s}
+.carousel-dot:hover::before{background:#ac6f46;width:30px}
+.carousel-dot.is-current::before{background:var(--orange);width:30px}
+.carousel-arrow:focus-visible,.carousel-dot:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:8px}
+.carousel-arrows{display:flex;justify-content:flex-end;gap:7px}
+.carousel-arrow{background:#fff;border:1.5px solid #bd9c8b;border-radius:50%;width:43px;height:43px;cursor:pointer;font:800 1.25rem 'Instrument Sans',sans-serif;color:var(--ink);display:grid;place-items:center;transition:background .15s,color .15s,border-color .15s}
+.carousel-arrow:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.demo-section-heading{margin:76px 0 23px}
+.workbench{background:var(--ai-paper);border:1px solid #e1cfc1;box-shadow:0 20px 40px rgba(53,25,28,.07)}
+.workbench-intro{display:flex;align-items:center;gap:12px;padding:15px 24px;background:#35191c;color:#fff;line-height:1.35}
+.workbench-spark{color:#f3af74;font-size:1.2rem}
+.workbench-intro>span:nth-child(2){font-size:.7rem;letter-spacing:.15em;font-weight:800}
+.workbench-instruction{color:#e2c8c1;margin-left:auto;font-size:.75rem}
+.demo-tabs{background:#35191c}
+.demo-tabs button{position:relative;min-height:65px}
+.demo-tabs button[aria-selected="true"]{background:#fffaf4;color:#35191c}
+.demo-tabs button[aria-selected="true"]:after{content:"";height:4px;background:var(--orange);position:absolute;left:0;right:0;top:0}
+.demo-tabs button:hover:not([aria-selected="true"]){background:#603339}
+.demo-panel{background:#fffaf4}
+.ai-close{margin-top:62px}
+@media(max-width:820px){
+  .carousel-banner{grid-template-columns:minmax(0,1fr)}
+  .banner-main{padding:32px 30px 25px}
+  .banner-main h4{max-width:22ch}
+  .banner-aside{border-left:0;border-top:1px solid #dfcab8;padding:22px 30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px}
+  .aside-label{grid-column:1/-1;margin-bottom:0}
+  .aside-step{padding:6px 0;border:0}
+  .aside-outcome{grid-column:1/-1;border-top:1px solid #d9c5b4;padding:14px 0 0;margin-top:0}
+  .carousel-hint{display:none}
+}
+@media(max-width:560px){
+  #agents{padding:62px 0 72px;margin-top:62px}
+  .banner-main{padding:27px 22px 26px}
+  .banner-overline{gap:10px;margin-bottom:22px}
+  .banner-main h4{font-size:clamp(1.94rem,8vw,2.65rem);margin-bottom:15px}
+  .banner-main>p:not(.banner-emphasis){font-size:.94rem}
+  .banner-emphasis{font-size:.89rem;margin-bottom:20px}
+  .banner-aside{display:block;padding:22px}
+  .aside-step{padding:12px 0;border-bottom:1px solid #d9c5b4}
+  .aside-outcome{border-top:0;padding-top:20px}
+  .capability-carousel{display:flex;flex-direction:column}
+  .carousel-controls{order:-1;grid-template-columns:auto 1fr auto;padding:10px 13px;gap:7px;border-top:0;border-bottom:1px solid #e6d6c7}
+  .carousel-identity{gap:0}
+  .carousel-dots{gap:0}
+  .carousel-dot{width:24px;height:38px}
+  .carousel-dot::before{width:16px;height:5px}
+  .carousel-dot.is-current::before,.carousel-dot:hover::before{width:20px}
+  .carousel-arrow{width:35px;height:35px;font-size:1.05rem}
+  .carousel-arrows{gap:4px}
+  .workbench-intro{padding:12px 15px}
+  .workbench-instruction{display:none}
+  .ai-close{margin-top:44px}
+}
+@media(prefers-reduced-motion:reduce){.banner-cta,.carousel-arrow,.carousel-dot::before{transition:none}}
+
 </style>
 
 </head>
@@ -420,7 +514,6 @@ header .btn:hover{background:#a94500}
     </section>
 
     <section id="agents" class="ai-section" aria-labelledby="ai-heading">
-      <div style="background-color: white:">
       <div class="ai-breakout">
         <div class="section-label"><span class="pin" aria-hidden="true"></span> AI AT WORK <span class="label-rule"></span> COMMERCIAL JUDGMENT × AI-NATIVE EXECUTION</div>
         <h2 id="ai-heading" class="ai-display">I don't just prompt.<br><em>I build the workflow.</em></h2>
@@ -436,48 +529,116 @@ header .btn:hover{background:#a94500}
         </div>
 
         <div class="ai-subhead-row">
-          <div><div class="eyebrow">THE OPERATING MODEL</div><h3>New tools. Real business problems.</h3></div>
-          <p>The technology changes. The objective doesn't: solve a more useful problem.</p>
+          <div><div class="eyebrow">AI IN PRACTICE</div><h3>Five ways I put AI to work.</h3></div>
+          <p>Not a list of tools. Five repeatable ways I approach actual business problems.</p>
         </div>
 
-        <div class="capability-grid">
-          <article class="capability feature-capability">
-            <div class="cap-top"><span class="cap-n">01 /</span><span class="cap-tag">AGENTIC WORKFLOWS</span></div>
-            <h4>A content research team<br>that fits in a prompt.</h4>
-            <p>Using AI-assisted workflows to sift through entertainment releases, research audience hooks and create weekly campaign recommendations. I review, correct and sharpen the work before it goes anywhere.</p>
-            <div class="cap-foot"><span>APPLICATION</span><strong>Content intelligence → customer communications</strong></div>
-          </article>
-          <article class="capability">
-            <div class="cap-top"><span class="cap-n">02 /</span><span class="cap-tag">DECISION INTELLIGENCE</span></div>
-            <h4>A second opinion that doesn't mind a challenge.</h4>
-            <p>From competitive mergers to price changes and churn economics, I use AI to test commercial alternatives, then interrogate the assumptions and execution risks.</p>
-            <div class="cap-foot"><span>APPLICATION</span><strong>Scenario analysis → decisions</strong></div>
-          </article>
-          <article class="capability">
-            <div class="cap-top"><span class="cap-n">03 /</span><span class="cap-tag">GEO / AEO</span></div>
-            <h4>What if customers stop searching and start asking?</h4>
-            <p>Exploring how AI answers reshape product discovery, and how SEO, SEM and answer-engine visibility can work together to improve qualified acquisition.</p>
-            <div class="cap-foot"><span>EXPLORING</span><strong>Search intent → AI visibility → conversion</strong></div>
-          </article>
-          <article class="capability">
-            <div class="cap-top"><span class="cap-n">04 /</span><span class="cap-tag">AI-ASSISTED PROTOTYPING</span></div>
-            <h4>I had a product idea.<br>So I built it.</h4>
-            <p>Using AI agents and prompt engineering to turn a decision-support concept into an interactive prototype. I own the problem, experience and quality bar.</p>
-            <div class="cap-foot"><span>APPLICATION</span><strong>Business brief → usable prototype</strong></div>
-          </article>
-          <article class="capability">
-            <div class="cap-top"><span class="cap-n">05 /</span><span class="cap-tag">CONTEXT ENGINEERING</span></div>
-            <h4>Better context. Better questions. Better work.</h4>
-            <p>Bringing product requirements, constraints and prior decisions into the process, so AI can help organise complex go-to-market work without losing sight of the real-world dependencies.</p>
-            <div class="cap-foot"><span>APPLICATION</span><strong>Source material → operational plans</strong></div>
-          </article>
+        <div class="capability-carousel ai-carousel" id="ai-carousel" role="region" aria-label="Five ways I work with AI" aria-roledescription="carousel" tabindex="0">
+          <div class="carousel-viewport" aria-live="off">
+            <article class="carousel-banner" role="group" aria-roledescription="slide" aria-label="1 of 5: Agentic workflows" data-slide="0">
+              <div class="banner-main">
+                <div class="banner-overline"><span class="banner-number">01 / 05</span><span class="banner-category">AGENTIC WORKFLOWS</span></div>
+                <h4>A content research team<br>that fits in a prompt.</h4>
+                <p>Hundreds of releases. A handful worth putting in front of customers. I use AI-assisted workflows to research shows, surface audience hooks and shape weekly campaign recommendations.</p>
+                <p class="banner-emphasis">I still decide what deserves attention, what sounds generic and what can go to market.</p>
+                <a class="banner-cta" href="#workbench" data-open-demo="marketing">Explore the marketing example <span aria-hidden="true">↗</span></a>
+              </div>
+              <aside class="banner-aside" aria-label="How the work gets done">
+                <p class="aside-label">FROM INTELLIGENCE TO ACTION</p>
+                <div class="aside-step"><span>THE INPUT</span><strong>Content schedules + audience signals</strong></div>
+                <div class="aside-step"><span>AI'S CONTRIBUTION</span><strong>Research, synthesis + initial copy</strong></div>
+                <div class="aside-step"><span>MY JUDGMENT</span><strong>Choose the hook, verify the claims, refine the message</strong></div>
+                <div class="aside-outcome"><span>BUSINESS OUTPUT</span><p>Weekly content picks and customer communications</p></div>
+              </aside>
+            </article>
+
+            <article class="carousel-banner" role="group" aria-roledescription="slide" aria-label="2 of 5: Decision intelligence" data-slide="1" hidden>
+              <div class="banner-main">
+                <div class="banner-overline"><span class="banner-number">02 / 05</span><span class="banner-category">DECISION INTELLIGENCE</span></div>
+                <h4>A second opinion.<br>Not the final word.</h4>
+                <p>What if a competitor merges? What if raising prices pushes customers away? I use AI to pressure-test scenarios and connect market research with commercial alternatives.</p>
+                <p class="banner-emphasis">The recommendation changes when assumptions, economics or operational realities don't hold up.</p>
+                <a class="banner-cta" href="#workbench" data-open-demo="decision">Try the decision lab <span aria-hidden="true">↗</span></a>
+              </div>
+              <aside class="banner-aside" aria-label="How the work gets done">
+                <p class="aside-label">FROM ASSUMPTIONS TO DECISIONS</p>
+                <div class="aside-step"><span>THE INPUT</span><strong>Market moves + pricing constraints</strong></div>
+                <div class="aside-step"><span>AI'S CONTRIBUTION</span><strong>Alternatives, sensitivities + counterarguments</strong></div>
+                <div class="aside-step"><span>MY JUDGMENT</span><strong>Challenge assumptions and weigh trade-offs</strong></div>
+                <div class="aside-outcome"><span>BUSINESS OUTPUT</span><p>Strategy decks, commercial cases and decision options</p></div>
+              </aside>
+            </article>
+
+            <article class="carousel-banner" role="group" aria-roledescription="slide" aria-label="3 of 5: GEO and AEO" data-slide="2" hidden>
+              <div class="banner-main">
+                <div class="banner-overline"><span class="banner-number">03 / 05</span><span class="banner-category">GEO / AEO · EXPLORING</span></div>
+                <h4>What if customers stop<br>searching and start asking?</h4>
+                <p>SEO optimises discovery in search results. GEO asks whether an AI answer can understand, trust and recommend your offering. I'm exploring what that means for streaming discovery and growth.</p>
+                <p class="banner-emphasis">Visibility isn't value until it can be measured against qualified traffic and conversion.</p>
+                <a class="banner-cta" href="#workbench" data-open-demo="geo">Explore the GEO experiment <span aria-hidden="true">↗</span></a>
+              </div>
+              <aside class="banner-aside" aria-label="How the work gets done">
+                <p class="aside-label">FROM SEARCH TO ANSWERS</p>
+                <div class="aside-step"><span>THE INPUT</span><strong>High-intent customer questions</strong></div>
+                <div class="aside-step"><span>AI'S CONTRIBUTION</span><strong>Discovery hypotheses + source comparisons</strong></div>
+                <div class="aside-step"><span>MY JUDGMENT</span><strong>Check factual accuracy and define measurable tests</strong></div>
+                <div class="aside-outcome"><span>PROPOSED EXPERIMENT</span><p>AI-answer visibility → visits → conversion</p></div>
+              </aside>
+            </article>
+
+            <article class="carousel-banner" role="group" aria-roledescription="slide" aria-label="4 of 5: AI-assisted prototyping" data-slide="3" hidden>
+              <div class="banner-main">
+                <div class="banner-overline"><span class="banner-number">04 / 05</span><span class="banner-category">AI-ASSISTED PROTOTYPING</span></div>
+                <h4>I had a product idea.<br>So I built it.</h4>
+                <p>I used AI agents and prompt engineering to turn a decision-support idea into an interactive prototype designed around the questions business leaders actually ask.</p>
+                <p class="banner-emphasis">The AI helped write the code. I directed the experience, the narrative and the quality bar.</p>
+                <div class="banner-footnote">DEMONSTRATED WORK · INTERACTIVE PROTOTYPE</div>
+              </div>
+              <aside class="banner-aside" aria-label="How the work gets done">
+                <p class="aside-label">FROM BUSINESS BRIEF TO PRODUCT</p>
+                <div class="aside-step"><span>THE INPUT</span><strong>A decision-making problem</strong></div>
+                <div class="aside-step"><span>AI'S CONTRIBUTION</span><strong>Interface, code + iteration support</strong></div>
+                <div class="aside-step"><span>MY JUDGMENT</span><strong>Design the information hierarchy and refine usability</strong></div>
+                <div class="aside-outcome"><span>BUSINESS OUTPUT</span><p>Interactive executive data-storytelling prototype</p></div>
+              </aside>
+            </article>
+
+            <article class="carousel-banner" role="group" aria-roledescription="slide" aria-label="5 of 5: Context engineering" data-slide="4" hidden>
+              <div class="banner-main">
+                <div class="banner-overline"><span class="banner-number">05 / 05</span><span class="banner-category">CONTEXT ENGINEERING</span></div>
+                <h4>Better context.<br>Better decisions.</h4>
+                <p>Product launches have moving parts: pricing, legal, technical readiness, customer journeys and sales. I give AI the relevant source material and constraints so it can organise the work rather than invent it.</p>
+                <p class="banner-emphasis">I look for what's missing, who needs to act, and what will break when the plan meets reality.</p>
+                <div class="banner-footnote">DEMONSTRATED WORK · PRODUCT + GO-TO-MARKET EXECUTION</div>
+              </div>
+              <aside class="banner-aside" aria-label="How the work gets done">
+                <p class="aside-label">FROM COMPLEXITY TO CLARITY</p>
+                <div class="aside-step"><span>THE INPUT</span><strong>Documents, decisions + dependencies</strong></div>
+                <div class="aside-step"><span>AI'S CONTRIBUTION</span><strong>Requirements, checklists + risk surfacing</strong></div>
+                <div class="aside-step"><span>MY JUDGMENT</span><strong>Validate owners, constraints and delivery readiness</strong></div>
+                <div class="aside-outcome"><span>BUSINESS OUTPUT</span><p>MRDs, launch plans and stakeholder briefings</p></div>
+              </aside>
+            </article>
+          </div>
+          <div class="carousel-controls">
+            <div class="carousel-identity"><span class="carousel-counter" id="carousel-counter" aria-live="polite">01 <small>/ 05</small></span><span class="carousel-hint">Use arrows to browse five applications</span></div>
+            <div class="carousel-dots" role="group" aria-label="Choose an AI application">
+              <button type="button" class="carousel-dot is-current" data-go-slide="0" aria-label="Show agentic workflows" aria-current="true"></button>
+              <button type="button" class="carousel-dot" data-go-slide="1" aria-label="Show decision intelligence"></button>
+              <button type="button" class="carousel-dot" data-go-slide="2" aria-label="Show GEO and AEO"></button>
+              <button type="button" class="carousel-dot" data-go-slide="3" aria-label="Show AI prototyping"></button>
+              <button type="button" class="carousel-dot" data-go-slide="4" aria-label="Show context engineering"></button>
+            </div>
+            <div class="carousel-arrows"><button class="carousel-arrow" id="carousel-prev" type="button" aria-label="Previous application"><span aria-hidden="true">←</span></button><button class="carousel-arrow" id="carousel-next" type="button" aria-label="Next application"><span aria-hidden="true">→</span></button></div>
+          </div>
         </div>
 
         <div class="demo-section-heading">
-          <div><div class="eyebrow">OPEN THE WORKBENCH</div><h3>Don't take my word for it.<br><em>Try the thinking.</em></h3></div>
-          <p>Three small, public-safe demonstrations of how I use AI: to model decisions, sharpen marketing and explore the next acquisition channel.</p>
+          <div><div class="eyebrow">INTERACTIVE CASE STUDIES</div><h3>Don't take my word for it.<br><em>Try the thinking.</em></h3></div>
+          <p>Choose a demo below, change an input, and see the trade-offs. These are interactive, not just screenshots.</p>
         </div>
         <div class="workbench" id="workbench">
+          <div class="workbench-intro"><span class="workbench-spark" aria-hidden="true">↘</span><span>CHOOSE A DEMO TO EXPLORE</span><span class="workbench-instruction">Then interact with the model, copy or checklist.</span></div>
           <div class="demo-tabs" role="tablist" aria-label="Interactive AI work examples">
             <button type="button" role="tab" id="tab-decision" aria-controls="panel-decision" aria-selected="true" tabindex="0" data-panel="decision"><span class="tab-index">01</span><span>Decision lab</span></button>
             <button type="button" role="tab" id="tab-marketing" aria-controls="panel-marketing" aria-selected="false" tabindex="-1" data-panel="marketing"><span class="tab-index">02</span><span>Human in the loop</span></button>
@@ -610,6 +771,46 @@ header .btn:hover{background:#a94500}
     $('geo-readout').textContent=done===4?'All four areas are covered in the plan. The next step is to test actual answer visibility, source accuracy and conversion lift.':done>=2?'Good start. Strengthen the remaining signals before evaluating whether discoverability improves.':'Start with accurate, accessible product facts. Optimisation cannot compensate for missing or inconsistent information.';
   }
   signals.forEach(x=>x.addEventListener('change',updateGEO));updateGEO();
+
+  // Capability carousel — manual only. No autoplay or motion required.
+  const carousel=$('ai-carousel');
+  const carouselSlides=Array.from(carousel.querySelectorAll('[data-slide]'));
+  const carouselDots=Array.from(carousel.querySelectorAll('[data-go-slide]'));
+  let activeSlide=0;
+  function showSlide(index){
+    activeSlide=(index+carouselSlides.length)%carouselSlides.length;
+    carouselSlides.forEach((el,i)=>{el.hidden=i!==activeSlide;});
+    carouselDots.forEach((el,i)=>{
+      el.classList.toggle('is-current',i===activeSlide);
+      if(i===activeSlide)el.setAttribute('aria-current','true');
+      else el.removeAttribute('aria-current');
+    });
+    $('carousel-counter').innerHTML=String(activeSlide+1).padStart(2,'0')+' <small>/ 05</small>';
+  }
+  $('carousel-prev').addEventListener('click',()=>showSlide(activeSlide-1));
+  $('carousel-next').addEventListener('click',()=>showSlide(activeSlide+1));
+  carouselDots.forEach((dot,i)=>dot.addEventListener('click',()=>showSlide(i)));
+  carousel.addEventListener('keydown',e=>{
+    if(e.target!==carousel)return;
+    if(e.key==='ArrowRight'){e.preventDefault();showSlide(activeSlide+1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();showSlide(activeSlide-1)}
+  });
+  let touchStartX=null,touchStartY=null;
+  carousel.querySelector('.carousel-viewport').addEventListener('touchstart',e=>{
+    if(!e.touches.length)return;touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY;
+  },{passive:true});
+  carousel.querySelector('.carousel-viewport').addEventListener('touchend',e=>{
+    if(touchStartX===null||!e.changedTouches.length)return;
+    const diffX=e.changedTouches[0].clientX-touchStartX;
+    const diffY=e.changedTouches[0].clientY-touchStartY;
+    if(Math.abs(diffX)>65&&Math.abs(diffX)>Math.abs(diffY)*1.3)showSlide(activeSlide+(diffX<0?1:-1));
+    touchStartX=null;touchStartY=null;
+  },{passive:true});
+  document.querySelectorAll('[data-open-demo]').forEach(link=>link.addEventListener('click',()=>{
+    const tab=$('tab-'+link.dataset.openDemo);
+    if(tab)showPanel(tab);
+  }));
+  showSlide(0);
 })();
 </script>
 
