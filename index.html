@@ -8,6 +8,17 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1c140f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#d9bd9d" media="(prefers-color-scheme: light)">
+  <script>
+  (function(){
+    var saved=null;
+    try{ saved=localStorage.getItem('tjh-theme'); }catch(e){}
+    var preferred=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+    document.documentElement.setAttribute('data-theme',(saved==='light'||saved==='dark')?saved:preferred);
+  })();
+  </script>
   <title>Thng Jun Hao</title>
 
   <meta name="description" content="Jun Hao Thng: growth, commercial strategy, customer engagement, and AI-native execution across streaming, gaming and e-commerce.">
@@ -320,6 +331,160 @@ header .btn:hover{background:#a94500}
 }
 @media(prefers-reduced-motion:reduce){.banner-cta,.carousel-arrow,.carousel-dot::before{transition:none}}
 
+
+/* COFFEE THEME - carefully tuned for dark-mode mobile and wider screens.
+   In light mode the original cream / #CC5500 colour story is unchanged. */
+html{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+.theme-toggle{margin-left:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:100px;background:rgba(255,255,255,.43);border:1.5px solid rgba(53,25,28,.35);font:700 .8rem "Instrument Sans",system-ui,sans-serif;color:#35191c;cursor:pointer;min-height:39px;transition:background .16s,transform .16s}
+.theme-toggle:hover{background:rgba(255,255,255,.7);transform:translateY(-1px)}
+.theme-toggle:focus-visible{outline:3px solid #cc5500;outline-offset:3px}
+.theme-icon{font-size:1.15rem;line-height:1}
+/* The oversized decorative star was competing with the content. Remove it. */
+.ai-close::after{content:none!important;display:none!important}
+.ai-close{isolation:isolate}
+.ai-close h3{font-size:clamp(3rem,7.1vw,5.2rem);letter-spacing:-.044em;overflow-wrap:normal}
+@media(max-width:600px){
+  header{padding-top:18px;padding-bottom:54px}
+  nav{gap:11px 16px;margin-bottom:48px;align-items:center}
+  nav a{font-size:.88rem;line-height:1.3}
+  .theme-toggle{margin-left:0;padding:7px 11px;min-height:41px}
+  h1{font-size:clamp(2.6rem,11.2vw,4.35rem);line-height:1.04;max-width:12ch;overflow-wrap:normal}
+  .ai-close{padding:26px 23px}
+  .ai-close h3{font-size:clamp(2.6rem,10vw,3.3rem);line-height:1.06;margin:11px 0 15px}
+  .ai-close p{font-size:.96rem;line-height:1.55}
+}
+/* A roasted-coffee palette replaces all wine / pink tones in dark mode. */
+html[data-theme="dark"]{
+  --ink:#f6eee4; --blue:#e9bd91; --sun:#f0b27d; --mist:#17110d;
+  --line:#4b3a30; --muted:#c6b5a6; --orange:#f7ac70;
+  --ai-paper:#271e18; --ai-dark:#1c140f; --ai-ink:#f6eee4;
+  --ai-line:#554136;
+}
+html[data-theme="dark"] body{background:#17110d;color:#f6eee4}
+html[data-theme="dark"] header{background:#291b13;color:#fff9f1}
+html[data-theme="dark"] header nav a{color:#f7e9d9}
+html[data-theme="dark"] header nav a:hover{color:#f4b681}
+html[data-theme="dark"] header .intro{color:#e0caba}
+html[data-theme="dark"] header .btn{background:#f0a866;color:#1e120b}
+html[data-theme="dark"] header .btn:hover{background:#ffd09f}
+html[data-theme="dark"] .theme-toggle{background:#473124;color:#ffe9d2;border-color:#866349}
+html[data-theme="dark"] .theme-toggle:hover{background:#63422e}
+html[data-theme="dark"] :is(a, .ai-coffee strong){color:#f7b885}
+html[data-theme="dark"] header .btn,html[data-theme="dark"] header nav a{color:#1e120b}
+html[data-theme="dark"] header nav a{color:#f7e9d9}
+html[data-theme="dark"] .btn:focus-visible,html[data-theme="dark"] a:focus-visible,html[data-theme="dark"] button:focus-visible{outline-color:#ffd09f}
+html[data-theme="dark"] details{background:#271c16;border-color:#574137;color:#f6eee4}
+html[data-theme="dark"] details[open]{border-color:#ba8b66}
+html[data-theme="dark"] :is(.num,.toggle::after){color:#f0ac77}
+html[data-theme="dark"] :is(.sub,.skill,.num small,figcaption,.roles span,footer){color:#c7b6a7}
+html[data-theme="dark"] .ask{background:#38271b;color:#f3e6d6}
+html[data-theme="dark"] .ask strong{color:#f5b67e}
+html[data-theme="dark"] .cells i{background:#433126}
+html[data-theme="dark"] .cells .goal{background:#d49b57;color:#21140e}
+html[data-theme="dark"] .cells b{background:#f8b071}
+html[data-theme="dark"] .roles li{border-color:#514037}
+html[data-theme="dark"] #agents::before{background:#1f1712;border-color:#4b372a}
+html[data-theme="dark"] :is(.ai-display,.ai-hero-lead,.ai-subhead-row h3,.demo-section-heading h3){color:#fff5e9}
+html[data-theme="dark"] :is(.ai-hero-copy,.ai-subhead-row>p,.demo-section-heading>p){color:#d0beaf}
+html[data-theme="dark"] .label-rule{background:#725544}
+html[data-theme="dark"] .operating-model{background:#2d211a;border-color:#554034}
+html[data-theme="dark"] .operating-model b{color:#f7ebdc}
+html[data-theme="dark"] .operating-model .rail-arrow{color:#b99475}
+html[data-theme="dark"] .capability-carousel{background:#261b15;border-color:#5b4334;box-shadow:0 17px 40px rgba(0,0,0,.24)}
+html[data-theme="dark"] .carousel-banner{background:#281e18}
+html[data-theme="dark"] :is(.banner-main h4,.banner-emphasis,.aside-step strong,.aside-outcome p){color:#fff2e4}
+html[data-theme="dark"] .banner-main>p:not(.banner-emphasis){color:#d7c5b6}
+html[data-theme="dark"] .banner-category{color:#e0c0a4}
+html[data-theme="dark"] .banner-aside{background:#36261b;border-color:#644b3a}
+html[data-theme="dark"] .aside-step{border-color:#604638}
+html[data-theme="dark"] :is(.aside-step span,.aside-outcome span){color:#d6b39a}
+html[data-theme="dark"] .aside-outcome{border-color:#604638}
+html[data-theme="dark"] .banner-footnote{border-color:#604638;color:#d2ac91}
+html[data-theme="dark"] .banner-cta{background:#f2a566;color:#24150d;box-shadow:0 4px 0 #9d4c19}
+html[data-theme="dark"] .banner-cta:hover{background:#ffd09f;color:#21130d}
+html[data-theme="dark"] .carousel-controls{background:#241a14;border-color:#5a4134}
+html[data-theme="dark"] .carousel-counter{color:#f5e5d6}
+html[data-theme="dark"] :is(.carousel-counter small,.carousel-hint){color:#c3a894}
+html[data-theme="dark"] .carousel-dot::before{background:#7b5c47}
+html[data-theme="dark"] .carousel-dot:hover::before{background:#dca576}
+html[data-theme="dark"] .carousel-dot.is-current::before{background:#f7ac70}
+html[data-theme="dark"] .carousel-arrow{background:#33241b;border-color:#98765e;color:#fff2e4}
+html[data-theme="dark"] .carousel-arrow:hover{background:#f2a566;border-color:#f2a566;color:#24150d}
+html[data-theme="dark"] .workbench{background:#281d17;border-color:#604638;box-shadow:0 20px 46px rgba(0,0,0,.25)}
+html[data-theme="dark"] :is(.workbench-intro,.demo-tabs){background:#1b130e;color:#f9e9da}
+html[data-theme="dark"] .workbench-instruction{color:#cdb5a2}
+html[data-theme="dark"] .demo-tabs button{color:#dfc6b2;border-color:#4b3328}
+html[data-theme="dark"] .demo-tabs button:hover:not([aria-selected="true"]){background:#473025;color:#fff5ec}
+html[data-theme="dark"] .demo-tabs button[aria-selected="true"]{background:#33241b;color:#fff2e4}
+html[data-theme="dark"] .demo-panel{background:#281d17;color:#f6eee4}
+html[data-theme="dark"] .demo-intro h4{color:#fff5e9}
+html[data-theme="dark"] .demo-intro p{color:#d4c1b1}
+html[data-theme="dark"] .pill{border-color:#8c6a55;color:#e7c4a8}
+html[data-theme="dark"] :is(.model-controls,.decision-results,.geo-intents,.geo-signals,.copy-card){background:#35271f;border-color:#614b3d;color:#f5eadb}
+html[data-theme="dark"] :is(.control-heading strong,.control-row label,.model-kicker,.insight-card p,.geo-signals-head strong,.copy-card-top small){color:#f5e9d8}
+html[data-theme="dark"] :is(.slider-ends,.delta-caption,.metric-mini-row span,.demo-disclaimer,.copy-note,.copy-count,.geo-help,.geo-readout){color:#c9b3a2}
+html[data-theme="dark"] .control-row input[type=range]{accent-color:#f2ad74}
+html[data-theme="dark"] .delta-number{color:#f1ae77}
+html[data-theme="dark"] .delta-number.negative{color:#ffc2a7}
+html[data-theme="dark"] .metric-mini-row{border-color:#705442}
+html[data-theme="dark"] :is(.metric-mini-row strong,.control-row output){color:#f7cc9f}
+html[data-theme="dark"] :is(.phone-bubble,.copy-card.after .phone-bubble){background:#453125;color:#f6e6d5}
+html[data-theme="dark"] .copy-card.after{border-color:#d88a4a;box-shadow:0 0 0 2px rgba(238,159,90,.11)}
+html[data-theme="dark"] .bubble-kicker{color:#dec2a7}
+html[data-theme="dark"] .copy-count span{color:#efbb8d}
+html[data-theme="dark"] .judgment-strip{background:#422d21;color:#f8eddf}
+html[data-theme="dark"] .judgment-button{background:#302119;color:#f5e8da;border-color:#937059}
+html[data-theme="dark"] :is(.judgment-button.active,.query-option.chosen){background:#f0aa70;color:#23150f;border-color:#f0aa70}
+html[data-theme="dark"] .query-option{background:#302219;color:#f7e9dc;border-color:#8a6550}
+html[data-theme="dark"] :is(.sample-prompt,.phone-bubble){background:#453125}
+html[data-theme="dark"] .sample-prompt span,html[data-theme="dark"] .geo-outcome span{color:#e0bd9f}
+html[data-theme="dark"] .sample-prompt p{color:#fff2e5}
+html[data-theme="dark"] .geo-outcome p{color:#d7c4b4}
+html[data-theme="dark"] .signal{border-color:#614b3d}
+html[data-theme="dark"] .signal input{accent-color:#f5ab73}
+html[data-theme="dark"] .geo-meter{background:#614735}
+html[data-theme="dark"] .geo-meter i{background:#f5ab73}
+html[data-theme="dark"] .ai-close{background:#34241a;color:#fff2e2;border:1px solid #684b36;box-shadow:0 16px 35px rgba(0,0,0,.15)}
+html[data-theme="dark"] .ai-close h3{color:#fff7ed}
+html[data-theme="dark"] .ai-close p{color:#ead8c4}
+html[data-theme="dark"] .ai-close :is(.close-eyebrow,strong){color:#f5b983}
+html[data-theme="dark"] .ai-coffee{background:#2e2119;border-color:#614938;color:#f7ebdc}
+html[data-theme="dark"] .ai-coffee strong{color:#f5b983}
+html[data-theme="dark"] :is(.demo-tabs button:focus-visible,.judgment-button:focus-visible,.query-option:focus-visible,.text-button:focus-visible,input:focus-visible,.carousel-arrow:focus-visible,.carousel-dot:focus-visible){outline-color:#ffd09f}
+@media(max-width:600px){
+  html[data-theme="dark"] header{background:#281b14}
+  html[data-theme="dark"] #agents::before{background:#1f1712}
+  html[data-theme="dark"] .banner-aside{border-color:#644b3a}
+}
+
+
+/* DARK-MODE FINISHING PASS — espresso / dark-roast, never burgundy. */
+html[data-theme="dark"] { background:#15100c; }
+html[data-theme="dark"] body { background:#15100c; }
+html[data-theme="dark"] #skills, html[data-theme="dark"] #experience,
+html[data-theme="dark"] #contact { color:#f5eee5; }
+html[data-theme="dark"] header { background:linear-gradient(155deg,#322217 0%,#241912 80%); }
+html[data-theme="dark"] .ai-close { background:linear-gradient(140deg,#3b2a1d 0%,#302219 100%); }
+html[data-theme="dark"] .ai-close h3 { color:#fffaf2; }
+html[data-theme="dark"] .ai-close .close-eyebrow { color:#e9a670; }
+html[data-theme="dark"] .ai-close strong { color:#f0b582; }
+html[data-theme="dark"] .ai-close p { color:#f0e5d9; }
+html[data-theme="dark"] .ai-close::before, html[data-theme="dark"] .ai-close::after { display:none!important; content:none!important; }
+@media (max-width:600px) {
+  .ai-close h3 { font-size:clamp(2.15rem,9vw,2.7rem); line-height:1.08; letter-spacing:-.04em; }
+  .ai-close { padding:22px 21px; border-radius:16px; margin-top:35px; }
+  .ai-close p { max-width:34ch; }
+  .ai-close strong { font-size:.94rem; line-height:1.45; display:block; }
+  html[data-theme="dark"] .ai-close { box-shadow:none; border:1px solid #70523b; }
+  header h1 { font-size:clamp(2.45rem,10.2vw,3.7rem); }
+}
+@media (max-width:370px) {
+ .theme-toggle { width:100%; justify-content:center; }
+ .ai-close { padding:20px 18px; }
+ .ai-close h3 { font-size:2.15rem; }
+}
+
 </style>
 
 </head>
@@ -330,7 +495,7 @@ header .btn:hover{background:#a94500}
 
     <div class="wrap">
 
-      <nav><a href="#skills">Core skills</a><a href="#experience">Experience</a><a href="#agents">AI at work</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Main navigation"><a href="#skills">Core skills</a><a href="#experience">Experience</a><a href="#agents">AI at work</a><a href="#contact">Contact</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"><span class="theme-icon" id="theme-icon" aria-hidden="true">&#9789;</span><span id="theme-toggle-label">Dark mode</span></button></nav>
 
       <h1>Thng Jun Hao</h1>
 
@@ -701,6 +866,34 @@ header .btn:hover{background:#a94500}
 (function(){
   'use strict';
   const $ = id => document.getElementById(id);
+  // Manual theme control. The initial setting follows the operating system unless overridden.
+  const themeButton=document.getElementById('theme-toggle');
+  const themeLabel=document.getElementById('theme-toggle-label');
+  const themeIcon=document.getElementById('theme-icon');
+  function syncThemeButton(){
+    const dark=document.documentElement.getAttribute('data-theme')==='dark';
+    themeLabel.textContent=dark?'Light mode':'Dark mode';
+    themeIcon.textContent=dark?'\u2600':'\u263e';
+    themeButton.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+  }
+  themeButton.addEventListener('click',()=>{
+    const next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',next);
+    try{localStorage.setItem('tjh-theme',next)}catch(e){}
+    syncThemeButton();
+  });
+  syncThemeButton();
+  if(window.matchMedia){
+    const media=window.matchMedia('(prefers-color-scheme: dark)');
+    media.addEventListener&&media.addEventListener('change',e=>{
+      let saved=null;try{saved=localStorage.getItem('tjh-theme')}catch(err){}
+      if(saved!=='dark'&&saved!=='light'){
+        document.documentElement.setAttribute('data-theme',e.matches?'dark':'light');
+        syncThemeButton();
+      }
+    });
+  }
+
   const tabs = Array.from(document.querySelectorAll('[role="tab"][data-panel]'));
   function showPanel(tab, focus=false){
     const name=tab.dataset.panel;
