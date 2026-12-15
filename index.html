@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thng Jun Hao</title>
+  <meta name="description" content="Lifecycle, CRM and product merchandising across streaming, gaming and e-commerce.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root{--ink:#35191c;--blue:#8e1b32;--sun:#8e1b32;--mist:#fbf7f2;--line:#eaddce;--muted:#6f5750}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--mist);color:var(--ink);line-height:1.6}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+a{color:var(--blue);font-weight:600}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+header{background:var(--blue);color:#fff;padding:22px 0 64px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:64px}
+nav a{color:#fff;text-decoration:none}
+h1,h2,.num,.title{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1{font-size:clamp(3rem,13vw,6rem);line-height:.95;letter-spacing:-.035em}
+.pitch{font-size:clamp(1.3rem,4vw,1.8rem);line-height:1.35;max-width:24ch;margin:22px 0 14px}
+.intro{max-width:52ch;color:#e3e8ff}
+.btn{display:inline-block;margin-top:28px;background:var(--sun);color:var(--ink);padding:13px 24px;border-radius:40px;text-decoration:none;font-weight:700}
+section{padding:56px 0 0}
+h2{font-size:2rem;letter-spacing:-.02em;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:22px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+details[open]{border-color:var(--blue)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:110px 1fr 24px;gap:14px;align-items:center;padding:18px 20px}
+summary::-webkit-details-marker{display:none}
+.num{font-size:2.5rem;font-weight:800;color:var(--blue);line-height:1;letter-spacing:-.03em}
+.num small{display:block;font:600 .8rem "Instrument Sans",sans-serif;letter-spacing:0;color:var(--muted);margin-top:4px}
+.title{display:block;font-size:1.2rem;font-weight:700;line-height:1.25}
+.skill{display:block;font-size:.9rem;color:var(--muted);margin-top:4px}
+.toggle::after{content:"+";font-size:1.7rem;color:var(--blue)}
+details[open] .toggle::after{content:"\2212"}
+.body{padding:2px 20px 22px}
+.problem{font-size:1.08rem;margin-bottom:12px}
+ul{padding-left:20px}
+li{margin-bottom:7px}
+.result{font-weight:700;margin:14px 0}
+.ask{background:#f6e9d8;border-radius:10px;padding:13px 16px}
+figure{margin:18px 0}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+.matrix{display:grid;grid-template-columns:22px 210px;grid-template-rows:210px 22px;gap:6px;font-size:.8rem;color:var(--muted)}
+.y{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+.x{grid-column:2;text-align:center}
+.cells{position:relative;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);gap:4px}
+.cells i{background:#f0e4d6;border-radius:6px;font-style:normal}
+.cells .goal{background:var(--sun);color:var(--ink);font-weight:700;text-align:center;padding-top:6px}
+.cells b{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--blue);left:calc(83% - 9px);top:calc(20% - 4px)}
+details[open] .cells b{animation:climb 1.8s .3s ease-in-out both}
+@keyframes climb{0%{left:calc(17% - 9px);top:calc(83% - 9px)}50%{left:calc(50% - 9px);top:calc(50% - 9px)}100%{left:calc(83% - 9px);top:calc(20% - 4px)}}
+.roles{list-style:none;padding:0}
+.roles li{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line);margin:0}
+.roles span{color:var(--muted)}
+.soon{background:var(--ink);color:#fff;border-radius:14px;padding:24px}
+.contact{padding-bottom:48px}
+footer{color:var(--muted);font-size:.9rem;padding:40px 0 30px}
+header{background:#d9bd9d;color:#35191c}nav a,.intro{color:#4a2b28}.btn{background:#f28c28;color:#35191c}a:focus-visible,summary:focus-visible{outline-color:#8e1b32}.cells .goal{background:#e3ae4a;color:#35191c}.soon{background:#35191c}
+@media(max-width:520px){summary{grid-template-columns:1fr 24px}.num{grid-column:1}.num small{display:inline;margin-left:8px}.toggle{grid-column:2;grid-row:1}.head{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}details[open] .cells b{animation:none}}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav><a href="#skills">Core skills</a><a href="#experience">Experience</a><a href="#agents">AI agents</a><a href="#contact">Contact</a></nav>
+      <h1>Thng Jun Hao</h1>
+      <p class="pitch">I figure out what makes people come back, then build for it.</p>
+      <p class="intro">9 years in B2C across streaming, gaming and e-commerce, in Singapore, Southeast Asia and global markets. Lifecycle, CRM and product merchandising, with AI agents to work faster.</p>
+      <a class="btn" href="mailto:thngjunhao@gmail.com?subject=Coffee%20chat">Let's have a coffee</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="skills">
+      <h2>Core skills</h2>
+      <p class="sub">Five stories. Open one to see what I did.</p>
+      <details open>
+        <summary>
+          <span class="num">10x<small>subscribers</small></span>
+          <span class="head"><span class="title">A little-known C-drama channel became a Top 3</span><span class="skill">Go-to-market and merchandising</span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="body">
+          <p class="problem">C-dramas were rising, but Singapore viewers didn't know we had them.</p>
+          <ul><li>Made a contrarian call: an always-on linear TV channel to build awareness fast</li><li>Recommended <em>Pursuit of Jade</em>, already on Netflix, buying linear rights only at a much lower cost</li><li>Turned sales teams into fans, with training, cheat sheets, incentives and free first episodes</li></ul>
+          <p class="result">10x subscribers in about 6 months, almost 50% more linear viewership, a Top 3 SVOD ranking and strong persistency.</p>
+          <p class="ask"><strong>Ask me over coffee:</strong> What shows do Singaporeans secretly enjoy watching?</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <span class="num">3x<small>click-through</small></span>
+          <span class="head"><span class="title">Lifecycle CRM for 120 million players</span><span class="skill">Growth, lifecycle and CRM</span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="body">
+          <p class="problem">Players of Genshin Impact and Honkai: Star Rail spanned 15 languages and very different tastes.</p>
+          <ul><li>Built reusable email sets, then weighted the content differently for each market</li><li>Wrote a visual explainer that made a complex new game mode easy to join</li><li>Earlier, at Shopee: grew monthly CRM contribution 30% while halving operating costs</li></ul>
+          <p class="result">Click-through rates tripled, open rates rose 12 points and churn reactivation improved 10%.</p>
+          <p class="ask"><strong>Ask me over coffee:</strong> How do you serve 15 languages without building everything 15 times?</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <span class="num">50+<small>player tags</small></span>
+          <span class="head"><span class="title">Knowing what each player cares about</span><span class="skill">Data, experimentation and personalisation</span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="body">
+          <p class="problem">The same game means something different to each player.</p>
+          <ul><li>Tagged players by favourite characters, play style and what their teams lacked</li><li>Tested different content and classification approaches, then kept what moved opens, clicks and logins</li></ul>
+          <figure>
+            <div class="matrix" role="img" aria-label="A 3 by 3 grid of game maturity against activeness. The goal is to move players to the top right.">
+              <span class="y">Activeness</span>
+              <div class="cells"><i></i><i></i><i class="goal">Goal</i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+              <span class="x">Game maturity</span>
+            </div>
+            <figcaption>The 3x3 I introduced to move players up and to the right.</figcaption>
+          </figure>
+          <p class="result">Personalisation drove the gains in opens, clicks and reactivation.</p>
+          <p class="ask"><strong>Ask me over coffee:</strong> Now that we have AI, how much faster can we build personalised experiences?</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <span class="num">1.5x<small>Mall GMV</small></span>
+          <span class="head"><span class="title">3,000+ brands, two scrolls that mattered</span><span class="skill">Commercial strategy and P&amp;L</span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="body">
+          <p class="problem">On 9.9 and 11.11, every brand wanted to look its best, and we couldn't hand-craft them all.</p>
+          <ul><li>Put human effort into the first two scrolls, where views and clicks concentrated</li><li>Worked with Product to automate the rest as an infinite scroll of top-clicked items</li><li>Freed the team to steer vouchers, budget and banners while the sale was live</li></ul>
+          <p class="result">Shopee Mall GMV grew 1.5x in my time there. Today I drive a multi-million-dollar streaming P&amp;L at Singtel.</p>
+          <p class="ask"><strong>Ask me over coffee:</strong> What do you think is Shopee's most searched product category?</p>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <span class="num">19<small>person team</small></span>
+          <span class="head"><span class="title">Building people and win-win deals</span><span class="skill">Leadership and partnerships</span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="body">
+          <p class="problem">A strong team member hesitated to make calls in a job full of daily decisions.</p>
+          <ul><li>Let her decide first, with me as the safety net, then gradually stepped back</li><li>With content partners, I negotiate on the value each side brings, not price alone</li><li>Right-size content packages to what audiences actually watch</li></ul>
+          <p class="result">No one is a blank piece of paper. Have some good faith in one another, it is the crux of a good partnership.</p>
+          <p class="ask"><strong>Ask me over coffee:</strong> A partner wants higher fees and you need lower costs. What do you do first?</p>
+        </div>
+      </details>
+    </section>
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="roles">
+        <li><span>2025 to now</span><p><strong>Singtel</strong><br>Senior Product Marketing Manager, TV, OTT and Digital Content</p></li>
+        <li><span>2023 to 2025</span><p><strong>HoYoverse</strong><br>Global CRM Marketing Manager</p></li>
+        <li><span>2021 to 2023</span><p><strong>Shopee</strong><br>Assistant Marketing Manager</p></li>
+        <li><span>2020 to 2021</span><p><strong>Singtel</strong><br>Business Planning Manager</p></li>
+        <li><span>2018 to 2020</span><p><strong>JUMBO Group</strong><br>Corporate Finance and Marketing Executive</p></li>
+        <li><span>2014 to 2017</span><p><strong>Singapore Management University</strong><br>BBA (Marketing), Summa Cum Laude</p></li>
+      </ul>
+    </section>
+    <section id="agents">
+      <div class="soon"><h2>AI agents</h2><p>Coming soon: agents I've built, for you to try yourself.</p></div>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Heard enough to be curious?</h2>
+      <p>I'd love to tell you the rest. Email <a href="mailto:thngjunhao@gmail.com?subject=Coffee%20chat">thngjunhao@gmail.com</a> or find me on <a href="https://linkedin.com/in/thngjunhao">LinkedIn</a>.</p>
+      <footer>&copy; 2026 Thng Jun Hao</footer>
+    </section>
+  </main>
+</body>
+</html>
