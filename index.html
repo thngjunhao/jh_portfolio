@@ -1,157 +1,412 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
   <meta charset="utf-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Thng Jun Hao</title>
-  <meta name="description" content="Lifecycle, CRM and product merchandising across streaming, gaming and e-commerce.">
+
+  <meta name="description" content="Jun Hao Thng: growth, commercial strategy, customer engagement, and AI-native execution across streaming, gaming and e-commerce.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
+
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
   <style>
+
 :root{--ink:#35191c;--blue:#8e1b32;--sun:#8e1b32;--mist:#fbf7f2;--line:#eaddce;--muted:#6f5750}
+
 *{box-sizing:border-box;margin:0;padding:0}
+
 html{scroll-behavior:smooth}
+
 body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--mist);color:var(--ink);line-height:1.6}
+
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
+
 a{color:var(--blue);font-weight:600}
+
 a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
 header{background:var(--blue);color:#fff;padding:22px 0 64px}
+
 nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:64px}
+
 nav a{color:#fff;text-decoration:none}
+
 h1,h2,.num,.title{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+
 h1{font-size:clamp(3rem,13vw,6rem);line-height:.95;letter-spacing:-.035em}
+
 .pitch{font-size:clamp(1.3rem,4vw,1.8rem);line-height:1.35;max-width:24ch;margin:22px 0 14px}
+
 .intro{max-width:52ch;color:#e3e8ff}
+
 .btn{display:inline-block;margin-top:28px;background:var(--sun);color:var(--ink);padding:13px 24px;border-radius:40px;text-decoration:none;font-weight:700}
+
 section{padding:56px 0 0}
+
 h2{font-size:2rem;letter-spacing:-.02em;margin-bottom:6px}
+
 .sub{color:var(--muted);margin-bottom:22px}
+
 details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+
 details[open]{border-color:var(--blue)}
+
 summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:110px 1fr 24px;gap:14px;align-items:center;padding:18px 20px}
+
 summary::-webkit-details-marker{display:none}
+
 .num{font-size:2.5rem;font-weight:800;color:var(--blue);line-height:1;letter-spacing:-.03em}
+
 .num small{display:block;font:600 .8rem "Instrument Sans",sans-serif;letter-spacing:0;color:var(--muted);margin-top:4px}
+
 .title{display:block;font-size:1.2rem;font-weight:700;line-height:1.25}
+
 .skill{display:block;font-size:.9rem;color:var(--muted);margin-top:4px}
+
 .toggle::after{content:"+";font-size:1.7rem;color:var(--blue)}
+
 details[open] .toggle::after{content:"\2212"}
+
 .body{padding:2px 20px 22px}
+
 .problem{font-size:1.08rem;margin-bottom:12px}
+
 ul{padding-left:20px}
+
 li{margin-bottom:7px}
+
 .result{font-weight:700;margin:14px 0}
+
 .ask{background:#f6e9d8;border-radius:10px;padding:13px 16px}
+
 figure{margin:18px 0}
+
 figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+
 .matrix{display:grid;grid-template-columns:22px 210px;grid-template-rows:210px 22px;gap:6px;font-size:.8rem;color:var(--muted)}
+
 .y{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+
 .x{grid-column:2;text-align:center}
+
 .cells{position:relative;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);gap:4px}
+
 .cells i{background:#f0e4d6;border-radius:6px;font-style:normal}
+
 .cells .goal{background:var(--sun);color:var(--ink);font-weight:700;text-align:center;padding-top:6px}
+
 .cells b{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--blue);left:calc(83% - 9px);top:calc(20% - 4px)}
+
 details[open] .cells b{animation:climb 1.8s .3s ease-in-out both}
+
 @keyframes climb{0%{left:calc(17% - 9px);top:calc(83% - 9px)}50%{left:calc(50% - 9px);top:calc(50% - 9px)}100%{left:calc(83% - 9px);top:calc(20% - 4px)}}
+
 .roles{list-style:none;padding:0}
+
 .roles li{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line);margin:0}
+
 .roles span{color:var(--muted)}
+
 .soon{background:var(--ink);color:#fff;border-radius:14px;padding:24px}
+
 .contact{padding-bottom:48px}
+
 footer{color:var(--muted);font-size:.9rem;padding:40px 0 30px}
-header{background:#d9bd9d;color:#35191c}nav a,.intro{color:#4a2b28}.btn{background:#f28c28;color:#35191c}a:focus-visible,summary:focus-visible{outline-color:#8e1b32}.cells .goal{background:#e3ae4a;color:#35191c}.soon{background:#35191c}
+
+header{background:#d9bd9d;color:#35191c}nav a,.intro{color:#4a2b28}.btn{background:#CC5500;color:#fff;font-size:1.17rem}a:focus-visible,summary:focus-visible{outline-color:#8e1b32}.cells .goal{background:#e3ae4a;color:#35191c}.soon{background:#35191c}
+
 @media(max-width:520px){summary{grid-template-columns:1fr 24px}.num{grid-column:1}.num small{display:inline;margin-left:8px}.toggle{grid-column:2;grid-row:1}.head{grid-column:1/-1}}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}details[open] .cells b{animation:none}}
+
+
+
+/* AI AT WORK — retains the source site's warm palette and #CC5500 accent. */
+:root{--orange:#CC5500;--ai-paper:#fffaf4;--ai-dark:#35191c;--ai-ink:#35191c;--ai-line:#e6d6c7}
+nav{gap:6px 24px}
+header .btn:hover{background:#a94500}
+#agents{padding-top:76px}
+.ai-breakout{width:min(1040px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%)}
+.section-label,.eyebrow,.mini-eyebrow,.close-eyebrow,.cap-tag,.cap-n,.cap-foot span,.model-kicker,.insight-label,.input-label,.sample-prompt span,.geo-outcome span,.bubble-kicker,.tab-index{letter-spacing:.13em;font-size:.69rem;font-weight:800}
+.section-label{color:var(--orange);display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.section-label .pin{width:9px;height:9px;background:var(--orange);border-radius:50%}
+.label-rule{height:1px;background:#dbc8b9;width:30px}
+.ai-display{max-width:920px;font-size:clamp(2.85rem,7.7vw,6.35rem);line-height:.99;letter-spacing:-.055em;margin:22px 0 18px}
+.ai-display em{font-style:normal;color:var(--orange)}
+.ai-hero-lead{font-size:clamp(1.18rem,2.4vw,1.65rem);font-weight:700;line-height:1.42;max-width:770px}
+.ai-hero-copy{margin:14px 0 24px;max-width:700px;font-size:1.04rem;color:var(--muted)}
+.operating-model{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:20px 24px;border:1px solid var(--ai-line);background:white;border-radius:14px;margin:28px 0 62px}
+.operating-model span:not(.rail-arrow){font-size:.72rem;color:var(--orange);letter-spacing:.09em;font-weight:800;white-space:nowrap}
+.operating-model b{color:var(--ink);font-size:.91rem;letter-spacing:0;margin-left:5px}
+.rail-arrow{font-weight:800;color:#bc9d89}
+.ai-subhead-row,.demo-section-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin:0 0 20px}
+.eyebrow{color:var(--orange);margin-bottom:10px}
+.ai-subhead-row h3,.demo-section-heading h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.12;letter-spacing:-.035em}
+.ai-subhead-row>p,.demo-section-heading>p{font-size:.94rem;color:var(--muted);max-width:285px}
+.capability-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.capability{padding:25px 25px 20px;min-height:253px;border:1px solid var(--ai-line);border-radius:15px;background:#fff;display:flex;flex-direction:column}
+.capability.feature-capability{background:var(--ai-dark);color:#fff;border-color:var(--ai-dark)}
+.cap-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:23px}
+.cap-tag{color:var(--orange);text-align:right}
+.feature-capability .cap-tag,.feature-capability .cap-n{color:#efb36d}
+.cap-n{color:var(--muted)}
+.capability h4{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:1.43rem;line-height:1.16;letter-spacing:-.025em;margin-bottom:11px}
+.capability p{font-size:.92rem;color:var(--muted);line-height:1.56;flex:1}
+.feature-capability p{color:#f2ded2}
+.cap-foot{margin-top:25px;padding-top:13px;border-top:1px solid var(--ai-line);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.feature-capability .cap-foot{border-color:#6a4849}
+.cap-foot span{color:var(--orange);font-size:.59rem}
+.cap-foot strong{font-size:.8rem;font-weight:700}
+.feature-capability .cap-foot span{color:#efb36d}
+.capability:last-child{grid-column:1/-1;min-height:185px}
+.capability:last-child h4{max-width:500px}
+.capability:last-child p{max-width:770px}
+.demo-section-heading{margin:70px 0 22px}
+.demo-section-heading h3 em{font-style:normal;color:var(--orange)}
+.workbench{background:var(--ai-dark);border-radius:20px;color:#fdf5ef;box-shadow:0 24px 55px rgba(53,25,28,.13);overflow:hidden}
+.demo-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(255,255,255,.18)}
+.demo-tabs button{border:0;border-right:1px solid rgba(255,255,255,.12);cursor:pointer;background:transparent;color:#d2b6ad;padding:19px 16px;font:700 .9rem 'Instrument Sans',sans-serif;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .15s,color .15s}
+.demo-tabs button:last-child{border-right:0}
+.demo-tabs button:hover{background:#4b282e;color:#fff}
+.demo-tabs button[aria-selected=true]{background:#fffaf4;color:#35191c}
+.demo-tabs .tab-index{color:var(--orange)}
+.demo-panel{padding:31px 35px 26px;background:var(--ai-paper);color:var(--ink)}
+.demo-panel[hidden]{display:none}
+.demo-intro{max-width:790px;margin-bottom:25px}
+.mini-eyebrow{color:var(--orange);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pill{border:1px solid #d3b29e;color:#785348;border-radius:20px;padding:4px 8px;font-size:.58rem;letter-spacing:.08em}
+.demo-intro h4{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.1;letter-spacing:-.035em;margin:13px 0 9px}
+.demo-intro p{max-width:650px;color:var(--muted);font-size:.95rem}
+.decision-layout,.geo-layout{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.model-controls,.decision-results,.geo-intents,.geo-signals{background:#fff;border:1px solid #e8dcd1;border-radius:13px;padding:22px}
+.control-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}
+.control-heading strong{font-size:1.05rem}
+.text-button{background:transparent;border:0;color:var(--orange);font:700 .8rem 'Instrument Sans',sans-serif;cursor:pointer;text-align:right}
+.text-button:hover{text-decoration:underline}
+.control-row{display:grid;grid-template-columns:1fr auto;gap:8px 10px;margin-bottom:24px}
+.control-row:last-child{margin-bottom:4px}
+.control-row label{font-size:.84rem;font-weight:700}
+.control-row output{font-size:.88rem;font-weight:800;color:var(--orange);font-variant-numeric:tabular-nums}
+.control-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--orange);cursor:pointer;margin:4px 0 0}
+.slider-ends{grid-column:1/-1;display:flex;justify-content:space-between;font-size:.7rem;color:var(--muted)}
+.decision-results{background:#f6e9d8;display:flex;flex-direction:column}
+.model-kicker{color:#80533d}
+.delta-number{font:800 clamp(2.05rem,4vw,3.3rem)/1.05 'Bricolage Grotesque',system-ui,sans-serif;color:var(--orange);margin:14px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.delta-number.negative{color:#8e1b32}
+.delta-caption{color:#6f5750;font-size:.78rem}
+.metric-mini-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid #d9bfa9;border-bottom:1px solid #d9bfa9;margin:23px 0;padding:17px 0}
+.metric-mini-row div{display:flex;flex-direction:column;gap:3px}.metric-mini-row span{font-size:.74rem;color:#6f5750}.metric-mini-row strong{font-size:1.1rem;font-variant-numeric:tabular-nums}
+.insight-card{margin-top:auto}.insight-label{color:var(--orange)}.insight-card p{margin-top:7px;font-size:.91rem;line-height:1.5}
+.demo-disclaimer{color:#846d62;font-size:.73rem;line-height:1.5;margin-top:16px}
+.copy-comparison{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.copy-card{background:#fff;border:1px solid #e8dcd1;border-radius:13px;padding:20px;display:flex;flex-direction:column}
+.copy-card.after{border:1.5px solid var(--orange);box-shadow:0 0 0 3px rgba(204,85,0,.05)}
+.copy-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.copy-card-top span{color:var(--orange);font-size:.7rem;font-weight:800;letter-spacing:.13em}.copy-card-top small{color:var(--muted);font-size:.72rem;text-align:right}
+.phone-bubble{background:#f4ece5;border-radius:12px;padding:16px 17px;flex:1;min-height:210px}.bubble-kicker{font-size:.58rem;color:#8b7267;margin-bottom:12px}.phone-bubble strong{display:block;font-size:1.04rem;line-height:1.4;margin-bottom:7px}.phone-bubble p{font-size:.9rem;line-height:1.5}
+.copy-card.after .phone-bubble{background:#fff7ec}
+.copy-note,.copy-count{font-size:.75rem;color:var(--muted);margin-top:13px}.copy-count{display:flex;justify-content:space-between;flex-wrap:wrap;gap:7px}.copy-count span{font-weight:700;color:#8a572d}
+.judgment-strip{background:#f3e5d7;border-radius:13px;padding:18px;margin-top:15px}.judgment-title{font-weight:800;font-size:.9rem;margin-bottom:11px}.judgment-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.judgment-button{border:1px solid #d5b9a4;background:#fff;color:var(--ink);border-radius:30px;padding:8px 12px;cursor:pointer;font:700 .78rem 'Instrument Sans',sans-serif}
+.judgment-button.active{background:var(--orange);color:white;border-color:var(--orange)}#judgment-explanation{font-size:.89rem;min-height:44px;line-height:1.5}
+.input-label{color:var(--orange);margin-bottom:11px}.geo-query-options{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}.query-option{border:1px solid #dac7b7;background:#fff;padding:8px 10px;border-radius:9px;color:var(--ink);font:700 .77rem 'Instrument Sans',sans-serif;cursor:pointer}.query-option.chosen{background:var(--orange);color:white;border-color:var(--orange)}
+.sample-prompt{background:#f4e5d6;border-radius:10px;padding:16px;margin-bottom:12px}.sample-prompt span,.geo-outcome span{color:#7d5b49;font-size:.64rem}.sample-prompt p{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:1.22rem;font-weight:700;line-height:1.34;margin-top:8px}.geo-outcome{padding:13px 3px}.geo-outcome p{font-size:.88rem;margin-top:6px;color:var(--muted)}
+.geo-signals-head{display:flex;justify-content:space-between;gap:10px;align-items:center}.geo-signals-head strong{font-size:1.02rem}.geo-signals-head span{font-size:.79rem;color:var(--orange);font-weight:800}.geo-help{color:var(--muted);font-size:.8rem;margin:9px 0 14px}.signal{display:flex;align-items:flex-start;gap:9px;padding:10px 0;border-bottom:1px solid #eee5de;font-size:.84rem;cursor:pointer}.signal input{margin-top:4px;accent-color:var(--orange);flex-shrink:0}.geo-meter{height:6px;border-radius:30px;background:#eddad1;overflow:hidden;margin:18px 0 8px}.geo-meter i{display:block;height:100%;background:var(--orange);width:50%;transition:width .2s}.geo-readout{font-size:.8rem;color:var(--muted);line-height:1.45}
+.ai-close{background:#f1dfc9;border-radius:17px;padding:38px 40px;margin-top:56px;position:relative;overflow:hidden}.ai-close:after{content:'✳';position:absolute;right:20px;bottom:-70px;font-size:250px;color:rgba(204,85,0,.11);pointer-events:none}.close-eyebrow{color:var(--orange)}.ai-close h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(3.8rem,9vw,6rem);line-height:1;margin:16px 0}.ai-close p{max-width:630px;margin-bottom:14px;font-size:1.02rem;position:relative;z-index:1}.ai-close strong{color:var(--orange);position:relative;z-index:1}.ai-coffee{background:#fff;border:1px solid var(--ai-line);border-radius:12px;padding:15px 19px;margin:16px 0 0;font-size:.91rem}.ai-coffee strong{color:var(--orange)}
+.demo-tabs button:focus-visible,.judgment-button:focus-visible,.query-option:focus-visible,.text-button:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(min-width:720px){.capability-grid>.feature-capability{min-height:268px}}
+@media(max-width:720px){.ai-breakout{width:min(100%,calc(100vw - 32px))}.ai-subhead-row,.demo-section-heading{align-items:start;flex-direction:column;gap:10px}.ai-subhead-row>p,.demo-section-heading>p{max-width:580px}.operating-model{gap:8px;padding:16px;margin-bottom:44px}.operating-model .rail-arrow{font-size:.8rem}.operating-model span:not(.rail-arrow){font-size:.63rem}.operating-model b{font-size:.78rem}.decision-layout,.geo-layout,.copy-comparison{grid-template-columns:1fr}.demo-panel{padding:23px 18px}.demo-tabs button{flex-direction:column;gap:4px;padding:15px 8px;font-size:.73rem}.capability{min-height:auto}.ai-close{padding:28px 24px}.demo-section-heading{margin-top:52px}}
+@media(max-width:560px){.capability-grid{grid-template-columns:1fr}.capability:last-child{grid-column:auto}.capability{padding:21px}.ai-display{font-size:clamp(2.6rem,11vw,4.3rem)}.section-label{font-size:.58rem;gap:7px}.label-rule{width:12px}.operating-model{gap:9px 12px}.operating-model .rail-arrow{display:none}.operating-model span:not(.rail-arrow){width:calc(50% - 8px)}.operating-model span:last-child{width:100%}.ai-hero-lead{font-size:1.15rem}.ai-hero-copy{font-size:.94rem}.model-controls,.decision-results,.geo-intents,.geo-signals{padding:17px}.phone-bubble{min-height:unset}.ai-section{padding-top:59px}.demo-tabs button span:last-child{line-height:1.2;text-align:center}}
+@media(prefers-reduced-motion:reduce){.geo-meter i,.demo-tabs button{transition:none}}
+
 </style>
+
 </head>
+
 <body>
+
   <header>
+
     <div class="wrap">
-      <nav><a href="#skills">Core skills</a><a href="#experience">Experience</a><a href="#agents">AI agents</a><a href="#contact">Contact</a></nav>
+
+      <nav><a href="#skills">Core skills</a><a href="#experience">Experience</a><a href="#agents">AI at work</a><a href="#contact">Contact</a></nav>
+
       <h1>Thng Jun Hao</h1>
+
       <p class="pitch">I figure out what makes people come back, then build for it.</p>
-      <p class="intro">9 years in B2C across streaming, gaming and e-commerce, in Singapore, Southeast Asia and global markets. Lifecycle, CRM and product merchandising, with AI agents to work faster.</p>
+
+      <p class="intro">9 years in B2C across streaming, gaming and e-commerce, in Singapore, Southeast Asia and global markets. Growth, CRM and commercial strategy, with AI as an operating advantage.</p>
+
       <a class="btn" href="mailto:thngjunhao@gmail.com?subject=Coffee%20chat">Let's have a coffee</a>
+
     </div>
+
   </header>
+
   <main class="wrap">
+
     <section id="skills">
+
       <h2>Core skills</h2>
+
       <p class="sub">Five stories. Open one to see what I did.</p>
+
       <details open>
+
         <summary>
+
           <span class="num">10x<small>subscribers</small></span>
+
           <span class="head"><span class="title">A little-known C-drama channel became a Top 3</span><span class="skill">Go-to-market and merchandising</span></span>
+
           <span class="toggle" aria-hidden="true"></span>
+
         </summary>
+
         <div class="body">
+
           <p class="problem">C-dramas were rising, but Singapore viewers didn't know we had them.</p>
+
           <ul><li>Made a contrarian call: an always-on linear TV channel to build awareness fast</li><li>Recommended <em>Pursuit of Jade</em>, already on Netflix, buying linear rights only at a much lower cost</li><li>Turned sales teams into fans, with training, cheat sheets, incentives and free first episodes</li></ul>
+
           <p class="result">10x subscribers in about 6 months, almost 50% more linear viewership, a Top 3 SVOD ranking and strong persistency.</p>
+
           <p class="ask"><strong>Ask me over coffee:</strong> What shows do Singaporeans secretly enjoy watching?</p>
+
         </div>
+
       </details>
+
       <details>
+
         <summary>
+
           <span class="num">3x<small>click-through</small></span>
+
           <span class="head"><span class="title">Lifecycle CRM for 120 million players</span><span class="skill">Growth, lifecycle and CRM</span></span>
+
           <span class="toggle" aria-hidden="true"></span>
+
         </summary>
+
         <div class="body">
+
           <p class="problem">Players of Genshin Impact and Honkai: Star Rail spanned 15 languages and very different tastes.</p>
+
           <ul><li>Built reusable email sets, then weighted the content differently for each market</li><li>Wrote a visual explainer that made a complex new game mode easy to join</li><li>Earlier, at Shopee: grew monthly CRM contribution 30% while halving operating costs</li></ul>
+
           <p class="result">Click-through rates tripled, open rates rose 12 points and churn reactivation improved 10%.</p>
+
           <p class="ask"><strong>Ask me over coffee:</strong> How do you serve 15 languages without building everything 15 times?</p>
+
         </div>
+
       </details>
+
       <details>
+
         <summary>
+
           <span class="num">50+<small>player tags</small></span>
+
           <span class="head"><span class="title">Knowing what each player cares about</span><span class="skill">Data, experimentation and personalisation</span></span>
+
           <span class="toggle" aria-hidden="true"></span>
+
         </summary>
+
         <div class="body">
+
           <p class="problem">The same game means something different to each player.</p>
+
           <ul><li>Tagged players by favourite characters, play style and what their teams lacked</li><li>Tested different content and classification approaches, then kept what moved opens, clicks and logins</li></ul>
+
           <figure>
+
             <div class="matrix" role="img" aria-label="A 3 by 3 grid of game maturity against activeness. The goal is to move players to the top right.">
+
               <span class="y">Activeness</span>
+
               <div class="cells"><i></i><i></i><i class="goal">Goal</i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+
               <span class="x">Game maturity</span>
+
             </div>
+
             <figcaption>The 3x3 I introduced to move players up and to the right.</figcaption>
+
           </figure>
+
           <p class="result">Personalisation drove the gains in opens, clicks and reactivation.</p>
+
           <p class="ask"><strong>Ask me over coffee:</strong> Now that we have AI, how much faster can we build personalised experiences?</p>
+
         </div>
+
       </details>
+
       <details>
+
         <summary>
+
           <span class="num">1.5x<small>Mall GMV</small></span>
+
           <span class="head"><span class="title">3,000+ brands, two scrolls that mattered</span><span class="skill">Commercial strategy and P&amp;L</span></span>
+
           <span class="toggle" aria-hidden="true"></span>
+
         </summary>
+
         <div class="body">
+
           <p class="problem">On 9.9 and 11.11, every brand wanted to look its best, and we couldn't hand-craft them all.</p>
+
           <ul><li>Put human effort into the first two scrolls, where views and clicks concentrated</li><li>Worked with Product to automate the rest as an infinite scroll of top-clicked items</li><li>Freed the team to steer vouchers, budget and banners while the sale was live</li></ul>
+
           <p class="result">Shopee Mall GMV grew 1.5x in my time there. Today I drive a multi-million-dollar streaming P&amp;L at Singtel.</p>
+
           <p class="ask"><strong>Ask me over coffee:</strong> What do you think is Shopee's most searched product category?</p>
+
         </div>
+
       </details>
+
       <details>
+
         <summary>
+
           <span class="num">19<small>person team</small></span>
+
           <span class="head"><span class="title">Building people and win-win deals</span><span class="skill">Leadership and partnerships</span></span>
+
           <span class="toggle" aria-hidden="true"></span>
+
         </summary>
+
         <div class="body">
+
           <p class="problem">A strong team member hesitated to make calls in a job full of daily decisions.</p>
+
           <ul><li>Let her decide first, with me as the safety net, then gradually stepped back</li><li>With content partners, I negotiate on the value each side brings, not price alone</li><li>Right-size content packages to what audiences actually watch</li></ul>
+
           <p class="result">No one is a blank piece of paper. Have some good faith in one another, it is the crux of a good partnership.</p>
+
           <p class="ask"><strong>Ask me over coffee:</strong> A partner wants higher fees and you need lower costs. What do you do first?</p>
+
         </div>
+
       </details>
+
     </section>
+
+
     <section id="experience">
       <h2>Experience</h2>
       <ul class="roles">
@@ -163,14 +418,199 @@ header{background:#d9bd9d;color:#35191c}nav a,.intro{color:#4a2b28}.btn{backgrou
         <li><span>2014 to 2017</span><p><strong>Singapore Management University</strong><br>BBA (Marketing), Summa Cum Laude</p></li>
       </ul>
     </section>
-    <section id="agents">
-      <div class="soon"><h2>AI agents</h2><p>Coming soon: agents I've built, for you to try yourself.</p></div>
+
+    <section id="agents" class="ai-section" aria-labelledby="ai-heading">
+      <div class="ai-breakout">
+        <div class="section-label"><span class="pin" aria-hidden="true"></span> AI AT WORK <span class="label-rule"></span> COMMERCIAL JUDGMENT × AI-NATIVE EXECUTION</div>
+        <h2 id="ai-heading" class="ai-display">I don't just prompt.<br><em>I build the workflow.</em></h2>
+        <p class="ai-hero-lead">I know the business. I know the customer. AI changes how much I can do about both.</p>
+        <p class="ai-hero-copy">I use AI as a researcher, analyst, creative partner and development team. Not to replace how I think, but to widen what I can explore, challenge and deliver.</p>
+
+        <div class="operating-model" aria-label="My AI working process">
+          <span>01 <b>Frame</b></span><span aria-hidden="true" class="rail-arrow">↗</span>
+          <span>02 <b>Explore</b></span><span aria-hidden="true" class="rail-arrow">↗</span>
+          <span>03 <b>Challenge</b></span><span aria-hidden="true" class="rail-arrow">↗</span>
+          <span>04 <b>Build</b></span><span aria-hidden="true" class="rail-arrow">↗</span>
+          <span>05 <b>Decide</b></span>
+        </div>
+
+        <div class="ai-subhead-row">
+          <div><div class="eyebrow">THE OPERATING MODEL</div><h3>New tools. Real business problems.</h3></div>
+          <p>The technology changes. The objective doesn't: solve a more useful problem.</p>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability feature-capability">
+            <div class="cap-top"><span class="cap-n">01 /</span><span class="cap-tag">AGENTIC WORKFLOWS</span></div>
+            <h4>A content research team<br>that fits in a prompt.</h4>
+            <p>Using AI-assisted workflows to sift through entertainment releases, research audience hooks and create weekly campaign recommendations. I review, correct and sharpen the work before it goes anywhere.</p>
+            <div class="cap-foot"><span>APPLICATION</span><strong>Content intelligence → customer communications</strong></div>
+          </article>
+          <article class="capability">
+            <div class="cap-top"><span class="cap-n">02 /</span><span class="cap-tag">DECISION INTELLIGENCE</span></div>
+            <h4>A second opinion that doesn't mind a challenge.</h4>
+            <p>From competitive mergers to price changes and churn economics, I use AI to test commercial alternatives, then interrogate the assumptions and execution risks.</p>
+            <div class="cap-foot"><span>APPLICATION</span><strong>Scenario analysis → decisions</strong></div>
+          </article>
+          <article class="capability">
+            <div class="cap-top"><span class="cap-n">03 /</span><span class="cap-tag">GEO / AEO</span></div>
+            <h4>What if customers stop searching and start asking?</h4>
+            <p>Exploring how AI answers reshape product discovery, and how SEO, SEM and answer-engine visibility can work together to improve qualified acquisition.</p>
+            <div class="cap-foot"><span>EXPLORING</span><strong>Search intent → AI visibility → conversion</strong></div>
+          </article>
+          <article class="capability">
+            <div class="cap-top"><span class="cap-n">04 /</span><span class="cap-tag">AI-ASSISTED PROTOTYPING</span></div>
+            <h4>I had a product idea.<br>So I built it.</h4>
+            <p>Using AI agents and prompt engineering to turn a decision-support concept into an interactive prototype. I own the problem, experience and quality bar.</p>
+            <div class="cap-foot"><span>APPLICATION</span><strong>Business brief → usable prototype</strong></div>
+          </article>
+          <article class="capability">
+            <div class="cap-top"><span class="cap-n">05 /</span><span class="cap-tag">CONTEXT ENGINEERING</span></div>
+            <h4>Better context. Better questions. Better work.</h4>
+            <p>Bringing product requirements, constraints and prior decisions into the process, so AI can help organise complex go-to-market work without losing sight of the real-world dependencies.</p>
+            <div class="cap-foot"><span>APPLICATION</span><strong>Source material → operational plans</strong></div>
+          </article>
+        </div>
+
+        <div class="demo-section-heading">
+          <div><div class="eyebrow">OPEN THE WORKBENCH</div><h3>Don't take my word for it.<br><em>Try the thinking.</em></h3></div>
+          <p>Three small, public-safe demonstrations of how I use AI: to model decisions, sharpen marketing and explore the next acquisition channel.</p>
+        </div>
+        <div class="workbench" id="workbench">
+          <div class="demo-tabs" role="tablist" aria-label="Interactive AI work examples">
+            <button type="button" role="tab" id="tab-decision" aria-controls="panel-decision" aria-selected="true" tabindex="0" data-panel="decision"><span class="tab-index">01</span><span>Decision lab</span></button>
+            <button type="button" role="tab" id="tab-marketing" aria-controls="panel-marketing" aria-selected="false" tabindex="-1" data-panel="marketing"><span class="tab-index">02</span><span>Human in the loop</span></button>
+            <button type="button" role="tab" id="tab-geo" aria-controls="panel-geo" aria-selected="false" tabindex="-1" data-panel="geo"><span class="tab-index">03</span><span>GEO experiment</span></button>
+          </div>
+
+          <div role="tabpanel" id="panel-decision" aria-labelledby="tab-decision" class="demo-panel">
+            <div class="demo-intro"><div class="mini-eyebrow">AI-DRIVEN DECISION INTELLIGENCE <span class="pill">ILLUSTRATIVE</span></div><h4>A price increase isn't a revenue strategy.</h4><p>Change the assumptions. See how quickly the economics shift. This is the kind of question I'd pressure-test before recommending a commercial move.</p></div>
+            <div class="decision-layout">
+              <div class="model-controls">
+                <div class="control-heading"><strong>Assumptions</strong><button type="button" class="text-button" id="reset-model">Reset scenario ↺</button></div>
+                <div class="control-row"><label for="price-slider">New monthly price</label><output id="price-output" for="price-slider">$15.00</output><input id="price-slider" type="range" min="12" max="22" step="0.5" value="15"><div class="slider-ends"><span>$12</span><span>$22</span></div></div>
+                <div class="control-row"><label for="base-slider">Subscriber base</label><output id="base-output" for="base-slider">10,000</output><input id="base-slider" type="range" min="2000" max="30000" step="1000" value="10000"><div class="slider-ends"><span>2,000</span><span>30,000</span></div></div>
+                <div class="control-row"><label for="churn-slider">Incremental churn</label><output id="churn-output" for="churn-slider">6%</output><input id="churn-slider" type="range" min="0" max="30" step="1" value="6"><div class="slider-ends"><span>0%</span><span>30%</span></div></div>
+              </div>
+              <div class="decision-results">
+                <span class="model-kicker">MONTHLY REVENUE CHANGE</span>
+                <div class="delta-number" id="delta-number" aria-live="polite">+$21,000</div>
+                <span class="delta-caption">Compared with $12.00 per subscriber</span>
+                <div class="metric-mini-row"><div><span>After change</span><strong id="after-revenue">$141,000</strong></div><div><span>Break-even churn</span><strong id="break-even">20.0%</strong></div></div>
+                <div class="insight-card"><span class="insight-label">THE COMMERCIAL QUESTION</span><p id="model-insight">If price rises but customers leave, where is the break-even point?</p></div>
+              </div>
+            </div>
+            <p class="demo-disclaimer">Hypothetical subscription model; assumes immediate full-period churn and fixed prices. Excludes acquisition, costs, churn timing, elasticity and tax. Not a real Singtel forecast.</p>
+          </div>
+
+          <div role="tabpanel" id="panel-marketing" aria-labelledby="tab-marketing" class="demo-panel" hidden>
+            <div class="demo-intro"><div class="mini-eyebrow">HUMAN-IN-THE-LOOP EVALUATION <span class="pill">WORKPLACE EXAMPLE</span></div><h4>The difference between generated copy and good copy.</h4><p>AI is useful for the first pass. The real advantage is editorial judgment: deciding what is credible, specific and worth a customer's attention.</p></div>
+            <div class="copy-comparison">
+              <div class="copy-card"><div class="copy-card-top"><span>BEFORE</span><small>Illustrative generic draft</small></div><div class="phone-bubble"><div class="bubble-kicker">SAMPLE PUSH NOTIFICATION</div><strong>New drama to watch</strong><p>A captivating story of love and secrets awaits. Watch Live in This Moment now on Ju Le Cool. First 4 episodes free!</p></div><div class="copy-note">Accurate offer. Weak reason to click.</div></div>
+              <div class="copy-card after"><div class="copy-card-top"><span>AFTER</span><small>Reviewed workplace draft</small></div><div class="phone-bubble"><div class="bubble-kicker">JU LE COOL · CAMPAIGN DRAFT</div><strong id="push-headline">✨ 5 women, 5 different lives</strong><p id="push-body">Picture-perfect lives, troubled marriages &amp; dreams at stake. Catch Tiffany Tang 唐嫣 in Live in This Moment《此刻的生活》. First 4 eps FREE on Ju Le Cool!</p></div><div class="copy-count"><span id="headline-count">0 / 50 headline</span><span id="body-count">0 / 180 body</span></div></div>
+            </div>
+            <div class="judgment-strip"><p class="judgment-title">What changed? Select a decision.</p><div class="judgment-buttons" role="group" aria-label="Marketing editorial decisions"><button type="button" class="judgment-button active" data-judgment="hook" aria-pressed="true">Specific hook</button><button type="button" class="judgment-button" data-judgment="cast" aria-pressed="false">Audience signal</button><button type="button" class="judgment-button" data-judgment="action" aria-pressed="false">Clear action</button></div><p id="judgment-explanation" aria-live="polite">“5 women, 5 different lives” gives a distinct creative angle instead of a generic promise of drama and secrets.</p></div>
+            <p class="demo-disclaimer">The generic draft is illustrative. The reviewed wording was shared in a workplace marketing discussion; actual customer deployment is not independently verified. No private communications are reproduced.</p>
+          </div>
+
+          <div role="tabpanel" id="panel-geo" aria-labelledby="tab-geo" class="demo-panel" hidden>
+            <div class="demo-intro"><div class="mini-eyebrow">GENERATIVE ENGINE OPTIMIZATION / ANSWER ENGINE OPTIMIZATION <span class="pill">PROPOSED EXPERIMENT</span></div><h4>What if your next customer asks AI, not Google?</h4><p>Traditional SEO asks whether a page can rank. GEO adds another question: does an answer engine understand, trust and surface your product when the customer asks?</p></div>
+            <div class="geo-layout">
+              <div class="geo-intents"><p class="input-label">START WITH CUSTOMER INTENT</p><div class="geo-query-options" role="group" aria-label="Choose a search intent"><button class="query-option chosen" type="button" data-query="drama" aria-pressed="true">Find a C-drama</button><button class="query-option" type="button" data-query="sport" aria-pressed="false">Watch live sports</button><button class="query-option" type="button" data-query="family" aria-pressed="false">Compare family plans</button></div><div class="sample-prompt"><span>CUSTOMER ASKS AN AI</span><p id="geo-question">“Where can I watch the latest Chinese dramas in Singapore?”</p></div><div class="geo-outcome"><span>WHAT THE BRAND NEEDS TO ANSWER</span><p id="geo-answer">Which titles are available, on what service, at what price, and why should the customer trust the answer?</p></div></div>
+              <div class="geo-signals"><div class="geo-signals-head"><strong>AI discovery checklist</strong><span id="geo-ready">2 of 4 signals</span></div><p class="geo-help">Toggle the content and measurement signals you'd investigate.</p><label class="signal"><input type="checkbox" checked><span>Clear, crawlable product and availability information</span></label><label class="signal"><input type="checkbox" checked><span>Pages structured around actual customer questions</span></label><label class="signal"><input type="checkbox"><span>Consistent facts across reliable third-party sources</span></label><label class="signal"><input type="checkbox"><span>Measurement of AI mentions, referrals and conversions</span></label><div class="geo-meter" aria-hidden="true"><i id="geo-meter-fill"></i></div><p class="geo-readout" id="geo-readout" aria-live="polite">Good start. Credible sources and measurement are still needed to test whether improved visibility produces growth.</p></div>
+            </div>
+            <p class="demo-disclaimer">An educational GEO planning exercise — not a live AI-search result, ranking prediction or claim of a completed GEO deployment. Any visibility gains would require experimental validation.</p>
+          </div>
+        </div>
+
+        <div class="ai-close"><span class="close-eyebrow">WHAT I WON'T OUTSOURCE</span><h3>Judgment.</h3><p>AI can generate ten convincing options in seconds. Knowing which assumptions are wrong, which idea makes commercial sense, and what to actually ship still takes experience.</p><strong>AI expands the possibilities. I own the decisions.</strong></div>
+        <p class="ai-coffee"><strong>Ask me over coffee:</strong> What's the most useful thing I've built with AI that isn't an AI agent?</p>
+      </div>
     </section>
+
     <section id="contact" class="contact">
       <h2>Heard enough to be curious?</h2>
-      <p>I'd love to tell you the rest. Email <a href="mailto:thngjunhao@gmail.com?subject=Coffee%20chat">thngjunhao@gmail.com</a> or find me on <a href="https://linkedin.com/in/thngjunhao">LinkedIn</a>.</p>
-      <footer>&copy; 2026 Thng Jun Hao</footer>
+      <p>I'd love to tell you the rest. Email <a href="mailto:thngjunhao@gmail.com?subject=Coffee%20chat">thngjunhao@gmail.com</a> or find me on <a href="https://linkedin.com/in/thngjunhao" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
     </section>
   </main>
+  <footer class="wrap">© 2026 Thng Jun Hao</footer>
+
+<script>
+(function(){
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const tabs = Array.from(document.querySelectorAll('[role="tab"][data-panel]'));
+  function showPanel(tab, focus=false){
+    const name=tab.dataset.panel;
+    for(const el of tabs){const is=el===tab; el.setAttribute('aria-selected',String(is));el.tabIndex=is?0:-1;}
+    for(const panel of document.querySelectorAll('.demo-panel'))panel.hidden=panel.id!=='panel-'+name;
+    if(focus)tab.focus();
+  }
+  tabs.forEach((tab,idx)=>{
+    tab.addEventListener('click',()=>showPanel(tab));
+    tab.addEventListener('keydown',e=>{
+      if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;
+      e.preventDefault();let next=idx;
+      if(e.key==='ArrowRight')next=(idx+1)%tabs.length;
+      if(e.key==='ArrowLeft')next=(idx-1+tabs.length)%tabs.length;
+      if(e.key==='Home')next=0;
+      if(e.key==='End')next=tabs.length-1;
+      showPanel(tabs[next],true);
+    });
+  });
+  const price=$('price-slider'),base=$('base-slider'),churn=$('churn-slider');
+  const fmtMoney=new Intl.NumberFormat('en-SG',{style:'currency',currency:'SGD',maximumFractionDigits:0});
+  const fmtInt=new Intl.NumberFormat('en-SG');
+  function updateModel(){
+    const p=Number(price.value),n=Number(base.value),c=Number(churn.value)/100,old=12;
+    const after=n*(1-c)*p,before=n*old,delta=after-before,breakeven=(1-old/p)*100;
+    $('price-output').textContent='$'+p.toFixed(2);
+    $('base-output').textContent=fmtInt.format(n);
+    $('churn-output').textContent=(c*100).toFixed(0)+'%';
+    $('delta-number').textContent=(delta>=0?'+':'−')+fmtMoney.format(Math.abs(delta));
+    $('delta-number').classList.toggle('negative',delta<0);
+    $('after-revenue').textContent=fmtMoney.format(after);
+    $('break-even').textContent=breakeven.toFixed(1)+'%';
+    const line=delta>0.01
+      ? 'Positive revenue impact under these assumptions. But at '+breakeven.toFixed(1)+'% incremental churn, the uplift disappears. What evidence supports the '+(c*100).toFixed(0)+'% churn estimate?'
+      : delta<-.01
+        ? 'Revenue declines despite the higher price. The churn assumption exceeds the '+breakeven.toFixed(1)+'% break-even threshold. Would a different offer or customer segment change the result?'
+        : 'The scenario is approximately revenue-neutral. The decision now turns on costs, lifetime value, timing and customer experience.';
+    $('model-insight').textContent=line;
+  }
+  [price,base,churn].forEach(x=>x.addEventListener('input',updateModel));
+  $('reset-model').addEventListener('click',()=>{price.value='15';base.value='10000';churn.value='6';updateModel()});
+  updateModel();
+  $('headline-count').textContent=Array.from($('push-headline').textContent).length+' / 50 headline';
+  $('body-count').textContent=Array.from($('push-body').textContent).length+' / 180 body';
+  const judgments={
+    hook:'“5 women, 5 different lives” gives a distinct creative angle instead of a generic promise of drama and secrets.',
+    cast:'Naming a recognisable lead actor makes the message relevant to a real audience, rather than relying on unspecific adjectives.',
+    action:'“First 4 eps FREE” turns interest into an immediate, low-friction reason to sample the show.'
+  };
+  document.querySelectorAll('.judgment-button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.judgment-button').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});
+    $('judgment-explanation').textContent=judgments[b.dataset.judgment];
+  }));
+  const prompts={
+    drama:['“Where can I watch the latest Chinese dramas in Singapore?”','Which titles are available, on what service, at what price, and why should the customer trust the answer?'],
+    sport:['“What are my options for watching live football in Singapore?”','Which sports rights are current, which devices work, and what are the subscription terms?'],
+    family:['“Which streaming package is best for a family in Singapore?”','What content is included, how do parental controls work, and how do the plans compare?']
+  };
+  document.querySelectorAll('.query-option').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.query-option').forEach(x=>{x.classList.toggle('chosen',x===b);x.setAttribute('aria-pressed',String(x===b))});
+    const [question,answer]=prompts[b.dataset.query];$('geo-question').textContent=question;$('geo-answer').textContent=answer;
+  }));
+  const signals=Array.from(document.querySelectorAll('.signal input'));
+  function updateGEO(){
+    const done=signals.filter(x=>x.checked).length;
+    $('geo-ready').textContent=done+' of '+signals.length+' signals';
+    $('geo-meter-fill').style.width=(done/signals.length*100)+'%';
+    $('geo-readout').textContent=done===4?'All four areas are covered in the plan. The next step is to test actual answer visibility, source accuracy and conversion lift.':done>=2?'Good start. Strengthen the remaining signals before evaluating whether discoverability improves.':'Start with accurate, accessible product facts. Optimisation cannot compensate for missing or inconsistent information.';
+  }
+  signals.forEach(x=>x.addEventListener('change',updateGEO));updateGEO();
+})();
+</script>
+
 </body>
 </html>
